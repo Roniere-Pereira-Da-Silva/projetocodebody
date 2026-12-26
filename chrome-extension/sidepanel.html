@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codebody — Extensão Escolar Google</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header class="cb-topbar">
+      <div class="cb-brand">
+        <img src="icons/icon-48.png" alt="Codebody" class="cb-logo" />
+        <div>
+          <h1>Codebody</h1>
+          <p id="cb-context-label">Extensão Google Chrome</p>
+        </div>
+      </div>
+      <div class="cb-actions">
+        <button id="cb-open-full" type="button" title="Abrir em tela cheia">Abrir Aba</button>
+        <button id="cb-toggle-settings" type="button" title="Configurar URL">URL</button>
+      </div>
+    </header>
+
+    <nav class="cb-nav" aria-label="Atalhos Codebody">
+      <button type="button" class="cb-tab active" data-tab="home">Painel</button>
+      <button type="button" class="cb-tab" data-tab="timetable">Horários</button>
+      <button type="button" class="cb-tab" data-tab="gemini">Gemini</button>
+      <button type="button" class="cb-tab" data-tab="building">Prédio 3D</button>
+      <button type="button" class="cb-tab" data-tab="interland">Interland</button>
+    </nav>
+
+    <section id="cb-settings" class="cb-settings hidden" aria-label="Configuração do servidor">
+      <label for="cb-url-input">URL do aplicativo Codebody</label>
+      <div class="cb-settings-row">
+        <input id="cb-url-input" type="url" placeholder="https://seu-codebody.run.app" />
+        <button id="cb-save-url" type="button">Salvar</button>
+      </div>
+    </section>
+
+    <main class="cb-frame-wrap">
+      <iframe
+        id="cb-app-frame"
+        title="Codebody Painel Lateral"
+        allow="clipboard-write; microphone"
+      ></iframe>
+    </main>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>

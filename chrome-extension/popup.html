@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Codebody — Extensão Escolar Google</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="header">
+      <img src="icons/icon-48.png" alt="Codebody" class="logo" />
+      <div>
+        <h1>Codebody Escolar</h1>
+        <p id="surface-status">Pronto para Google Workspace</p>
+      </div>
+    </header>
+
+    <main class="body">
+      <button id="btn-open-sidepanel" type="button" class="primary-btn">
+        Abrir Painel Lateral (Side Panel)
+      </button>
+
+      <div class="grid">
+        <button type="button" class="tile" data-route="/dashboard/timetable/" data-tab="timetable">
+          <strong>Central de Horários</strong>
+          <span>Mapa mental e Trello</span>
+        </button>
+        <button type="button" class="tile" data-route="/dashboard/gemini/" data-tab="gemini">
+          <strong>Assistente Gemini</strong>
+          <span>IA pedagógica</span>
+        </button>
+        <button type="button" class="tile" data-route="/dashboard/my-building/" data-tab="building">
+          <strong>Meu Prédio 3D</strong>
+          <span>Evolução do aluno</span>
+        </button>
+        <button type="button" class="tile" data-route="/dashboard/interland/" data-tab="interland">
+          <strong>Interland</strong>
+          <span>Cidadania digital</span>
+        </button>
+      </div>
+
+      <div class="url-box">
+        <label for="popup-url">Endereço da escola / plataforma</label>
+        <div class="url-row">
+          <input id="popup-url" type="url" />
+          <button id="popup-save-url" type="button">Salvar</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

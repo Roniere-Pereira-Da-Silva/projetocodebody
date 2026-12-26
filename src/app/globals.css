@@ -1,0 +1,223 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 60% Crisp Cool Alabaster Canvas */
+    --background: 210 33% 98%;
+    --foreground: 222 47% 11%;
+
+    /* 30% Elevated Pure White Structural Surfaces */
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
+
+    /* Deep Editorial Ink Primary */
+    --primary: 222 47% 14%;
+    --primary-foreground: 210 40% 98%;
+
+    /* Soft Structural Tints */
+    --secondary: 214 32% 95%;
+    --secondary-foreground: 222 47% 14%;
+    --muted: 214 28% 94%;
+    --muted-foreground: 215 16% 44%;
+
+    /* 10% Refined Academic Indigo Accent */
+    --accent: 226 70% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Semantic Destructive */
+    --destructive: 0 74% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Crisp Hairline Borders */
+    --border: 214 24% 89%;
+    --input: 214 24% 86%;
+    --ring: 226 70% 50%;
+
+    /* Harmonized Chart Palette */
+    --chart-1: 226 70% 50%;
+    --chart-2: 162 63% 38%;
+    --chart-3: 32 90% 48%;
+    --chart-4: 262 60% 54%;
+    --chart-5: 344 72% 52%;
+
+    /* Cohesive Radius Scale */
+    --radius: 0.75rem;
+
+    /* Sidebar Surface */
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 25% 27%;
+    --sidebar-primary: 222 47% 14%;
+    --sidebar-primary-foreground: 210 40% 98%;
+    --sidebar-accent: 214 32% 95%;
+    --sidebar-accent-foreground: 222 47% 14%;
+    --sidebar-border: 214 24% 91%;
+    --sidebar-ring: 226 70% 50%;
+  }
+
+  /* Calibrated User-Selectable Accent Themes (WCAG AA Compliant) */
+  [data-accent="blue"] {
+    --accent: 221 83% 50%;
+    --accent-foreground: 0 0% 100%;
+    --ring: 221 83% 50%;
+  }
+  [data-accent="violet"] {
+    --accent: 258 72% 54%;
+    --accent-foreground: 0 0% 100%;
+    --ring: 258 72% 54%;
+  }
+  [data-accent="green"] {
+    --accent: 158 64% 36%;
+    --accent-foreground: 0 0% 100%;
+    --ring: 158 64% 36%;
+  }
+  [data-accent="orange"] {
+    --accent: 22 86% 48%;
+    --accent-foreground: 0 0% 100%;
+    --ring: 22 86% 48%;
+  }
+  [data-accent="pink"] {
+    --accent: 342 74% 48%;
+    --accent-foreground: 0 0% 100%;
+    --ring: 342 74% 48%;
+  }
+
+  .dark {
+    /* 60% Midnight Slate Canvas */
+    --background: 222 42% 8%;
+    --foreground: 210 38% 96%;
+
+    /* 30% Elevated Slate Structural Surfaces (delta <= 12%) */
+    --card: 222 36% 12%;
+    --card-foreground: 210 38% 96%;
+    --popover: 222 36% 12%;
+    --popover-foreground: 210 38% 96%;
+
+    /* Crisp Light Ink Primary */
+    --primary: 210 40% 96%;
+    --primary-foreground: 222 47% 11%;
+
+    /* Subtle Dark Tints */
+    --secondary: 217 30% 17%;
+    --secondary-foreground: 210 38% 96%;
+    --muted: 217 30% 16%;
+    --muted-foreground: 215 20% 66%;
+
+    /* Luminous Accessible Indigo Accent */
+    --accent: 224 84% 62%;
+    --accent-foreground: 0 0% 100%;
+
+    /* Destructive */
+    --destructive: 0 68% 52%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Crisp Dark Hairline Borders */
+    --border: 217 26% 20%;
+    --input: 217 26% 22%;
+    --ring: 224 84% 62%;
+
+    /* Charts */
+    --chart-1: 224 84% 62%;
+    --chart-2: 162 60% 48%;
+    --chart-3: 34 88% 56%;
+    --chart-4: 265 68% 66%;
+    --chart-5: 344 76% 60%;
+
+    /* Dark Sidebar Surface */
+    --sidebar-background: 222 40% 10%;
+    --sidebar-foreground: 214 32% 86%;
+    --sidebar-primary: 210 40% 96%;
+    --sidebar-primary-foreground: 222 47% 11%;
+    --sidebar-accent: 217 30% 16%;
+    --sidebar-accent-foreground: 210 38% 96%;
+    --sidebar-border: 217 26% 18%;
+    --sidebar-ring: 224 84% 62%;
+  }
+
+  .dark[data-accent="blue"] {
+    --accent: 217 91% 60%;
+  }
+  .dark[data-accent="violet"] {
+    --accent: 262 83% 66%;
+  }
+  .dark[data-accent="green"] {
+    --accent: 158 64% 46%;
+  }
+  .dark[data-accent="orange"] {
+    --accent: 25 90% 56%;
+  }
+  .dark[data-accent="pink"] {
+    --accent: 344 80% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  h1, h2, h3, h4 {
+    @apply font-headline tracking-tight;
+    text-wrap: balance;
+  }
+  .dark body {
+    letter-spacing: 0.005em;
+  }
+}
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Harmonized FullCalendar tokens */
+.fc {
+  --fc-border-color: hsl(var(--border));
+  --fc-page-bg-color: hsl(var(--card));
+  --fc-neutral-bg-color: hsl(var(--muted));
+  --fc-today-bg-color: hsl(var(--accent) / 0.08);
+  --fc-button-bg-color: hsl(var(--secondary));
+  --fc-button-border-color: hsl(var(--border));
+  --fc-button-text-color: hsl(var(--foreground));
+  --fc-button-hover-bg-color: hsl(var(--muted));
+  --fc-button-hover-border-color: hsl(var(--border));
+  --fc-button-active-bg-color: hsl(var(--primary));
+  --fc-button-active-border-color: hsl(var(--primary));
+  --fc-event-border-color: transparent;
+  font-family: var(--font-dm-sans), system-ui, sans-serif;
+}
+
+.fc .fc-toolbar-title {
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.fc .fc-button {
+  border-radius: 0.5rem;
+  font-weight: 500;
+  font-size: 0.8125rem;
+  padding: 0.4rem 0.75rem;
+  box-shadow: none !important;
+}
+
+.fc .fc-button-primary:not(:disabled).fc-button-active {
+  color: hsl(var(--primary-foreground));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
